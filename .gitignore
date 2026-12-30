@@ -1,0 +1,10 @@
+# Mirrors the City Scout source repo ignore rules.
+# API keys live in Secret Manager / local .env — never commit them.
+env/
+.env
+.venv
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+entries.db

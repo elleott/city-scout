@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City Scout</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-top">
+      <svg class="sun" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+        <circle cx="24" cy="24" r="9" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="3.2" stroke-linecap="round">
+          <line x1="24" y1="2" x2="24" y2="10"/>
+          <line x1="24" y1="38" x2="24" y2="46"/>
+          <line x1="2" y1="24" x2="10" y2="24"/>
+          <line x1="38" y1="24" x2="46" y2="24"/>
+          <line x1="8.5" y1="8.5" x2="14" y2="14"/>
+          <line x1="34" y1="34" x2="39.5" y2="39.5"/>
+          <line x1="39.5" y1="8.5" x2="34" y2="14"/>
+          <line x1="14" y1="34" x2="8.5" y2="39.5"/>
+        </g>
+      </svg>
+      <h1>City Scout</h1>
+    </div>
+    <p class="lede">Tell me the day you're after and I'll put together a little plan — the stops, the route, and what it'll cost. Weather included.</p>
+  </header>
+
+  <main>
+    <div class="board" id="board" hidden>
+      <section class="map-card" id="map-panel" hidden aria-labelledby="map-title">
+        <h2 id="map-title">Where you'll go</h2>
+        <div id="map"></div>
+        <p class="map-note" id="map-note" hidden></p>
+      </section>
+
+      <div class="day-grid">
+        <section class="route-card" id="route-panel" hidden aria-labelledby="route-title">
+          <h2 id="route-title">The route</h2>
+          <ol class="route-list" id="route"></ol>
+          <p class="change-note" id="change-note" hidden></p>
+        </section>
+
+        <aside class="budget-card" id="ledger-panel" hidden aria-labelledby="ledger-title">
+          <h2 id="ledger-title">What it costs</h2>
+          <div class="total-line">
+            <span class="amount" id="total"></span>
+            <span class="of" id="of"></span>
+          </div>
+          <p class="verdict" id="verdict"></p>
+          <ul class="line-items" id="line-items"></ul>
+        </aside>
+      </div>
+    </div>
+
+    <div id="chips" aria-live="polite"></div>
+
+    <details id="conversation" open>
+      <summary>Conversation</summary>
+      <div id="chat"></div>
+    </details>
+
+    <div class="refine" id="refine"></div>
+
+    <div class="starters" id="starters">
+      <span class="starters-label">Try one:</span>
+      <button type="button" data-prompt="A rainy day in Denver under $50">A rainy day in Denver under $50</button>
+      <button type="button" data-prompt="Coffee and a museum in Denver">Coffee and a museum in Denver</button>
+      <button type="button" data-prompt="A vegetarian day in Denver under $40">A vegetarian day in Denver under $40</button>
+    </div>
+
+    <form id="composer" class="composer">
+      <input id="input" placeholder="Ask City Scout…" autocomplete="off" autofocus aria-label="Message City Scout">
+      <button class="send" id="send" type="submit">Send</button>
+    </form>
+  </main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/static/markdown.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

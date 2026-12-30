@@ -1,0 +1,159 @@
+{
+  "places": [
+    {
+      "id": "ChIJ68169TR5bIcRvDbUODfCEJU",
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "sandwich_shop",
+        "bakery",
+        "food_store",
+        "restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1725 E 17th Ave, Denver, CO 80218, USA",
+      "location": {
+        "latitude": 39.7434368,
+        "longitude": -104.9665234
+      },
+      "rating": 4.8,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 1022,
+      "displayName": {
+        "text": "The Weathervane Cafe",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Coffeehouse serving espresso drinks, breakfast & lunch fare, plus sweets, in a quaint, funky space.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJ2eohFQB5bIcRuAe4ToT3TyU",
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "3800 Julian St, Denver, CO 80211, USA",
+      "location": {
+        "latitude": 39.7696963,
+        "longitude": -105.0313978
+      },
+      "rating": 4.9,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+      "userRatingCount": 462,
+      "displayName": {
+        "text": "Coffeegraph",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJA7Rtwnp5bIcRJk7rqC-6hMo",
+      "types": [
+        "cafe",
+        "cocktail_bar",
+        "breakfast_restaurant",
+        "coffee_shop",
+        "american_restaurant",
+        "food_store",
+        "bar",
+        "restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1490 16th St Mall, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.75028,
+        "longitude": -104.999231
+      },
+      "rating": 4.3,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+      "userRatingCount": 535,
+      "displayName": {
+        "text": "Little Finch",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJFaLNgjN5bIcRpXjTroYfHzQ",
+      "types": [
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1552 E 17th Ave, Denver, CO 80218, USA",
+      "location": {
+        "latitude": 39.7430775,
+        "longitude": -104.9689769
+      },
+      "rating": 4.5,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 1403,
+      "displayName": {
+        "text": "Olive & Finch",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Warm market & bistro with a coffee bar, plus a menu of pastries, sandwiches, beer & wine.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJ9yCQyL95bIcR5u0Ak8O2iss",
+      "types": [
+        "coffee_shop",
+        "community_center",
+        "inn",
+        "cafe",
+        "lodging",
+        "tea_house",
+        "food_store",
+        "event_venue",
+        "food",
+        "store",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "formattedAddress": "925 E 17th Ave, Denver, CO 80218, USA",
+      "location": {
+        "latitude": 39.743546699999996,
+        "longitude": -104.97537919999999
+      },
+      "rating": 4.8,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 271,
+      "displayName": {
+        "text": "Plant Magic Cafe",
+        "languageCode": "en"
+      }
+    }
+  ]
+}

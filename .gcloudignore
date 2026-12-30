@@ -1,0 +1,13 @@
+# Source-upload ignore for `gcloud builds submit` — mirrors .dockerignore.
+# Why this file matters: without it, gcloud tars and uploads THE WHOLE
+# directory to the Cloud Build source bucket — including the gitignored
+# .env (real keys!) and the 118M .venv. The Dockerfile's .dockerignore
+# only protects the image, not the upload.
+.venv/
+.env
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+tests/

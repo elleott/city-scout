@@ -1,0 +1,23 @@
+{
+  "place_id": "ChIJFaqhMyt_bIcRMfeTGF4E8kM",
+  "name": "Denver Art Museum",
+  "pros": [
+    "Incredible, diverse, and well-curated art collection across multiple buildings and floors",
+    "Impressive Black and Native American art sections",
+    "Friendly staff",
+    "Great and huge museum gift shop",
+    "Sleek and easy-to-navigate layout with connected buildings",
+    "Amazing skyline views from the rooftop terraces"
+  ],
+  "cons": [
+    "No separate line or advantage for visitors who purchased tickets in advance, requiring waiting in line to get tickets scanned",
+    "Requires a significant amount of time to see everything (may take an entire day)"
+  ],
+  "sentiment": 0.92,
+  "sample_quotes": [
+    "coming here was the highlight of my trip!",
+    "no advantage to buying in advance. They could certainly have a better system in place for this…",
+    "So sleek and easy to navigate, and I always love when you can see the lower floors"
+  ],
+  "review_count": 5
+}

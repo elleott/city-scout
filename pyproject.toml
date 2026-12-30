@@ -1,0 +1,11 @@
+# Dev tooling config only — runtime deps live in requirements.txt.
+# Dev install: pip install -r requirements.txt pytest pytest-asyncio ruff
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

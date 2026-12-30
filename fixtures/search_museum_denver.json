@@ -1,0 +1,147 @@
+{
+  "places": [
+    {
+      "id": "ChIJFaqhMyt_bIcRMfeTGF4E8kM",
+      "types": [
+        "art_museum",
+        "tourist_attraction",
+        "museum",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "100 W 14th Ave Pkwy, Denver, CO 80204, USA",
+      "location": {
+        "latitude": 39.7371878,
+        "longitude": -104.9893451
+      },
+      "rating": 4.7,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 16569,
+      "displayName": {
+        "text": "Denver Art Museum",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "2 buildings (the second designed by architect Daniel Libeskind) highlighting Western & regional art.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJI3SnU1F5bIcREWJ08vMIP80",
+      "types": [
+        "tourist_attraction",
+        "museum",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "2001 Colorado Blvd, Denver, CO 80205, USA",
+      "location": {
+        "latitude": 39.7475261,
+        "longitude": -104.9428078
+      },
+      "rating": 4.7,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 18730,
+      "displayName": {
+        "text": "Denver Museum of Nature & Science",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Movie theater chain known for presenting 3D films on a giant screen, including blockbusters.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJH5sxlCp_bIcR7IqinQjhWYk",
+      "types": [
+        "history_museum",
+        "tourist_attraction",
+        "museum",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1200 Broadway, Denver, CO 80203, USA",
+      "location": {
+        "latitude": 39.7358374,
+        "longitude": -104.98713049999999
+      },
+      "rating": 4.6,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 3252,
+      "displayName": {
+        "text": "Colorado History Museum",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Interactive museum showcasing state-history exhibits, lectures & more in an eco-friendly building.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJHzj7kbt4bIcR_Fi8q1-va8A",
+      "types": [
+        "tourist_attraction",
+        "gift_shop",
+        "museum",
+        "non_profit_organization",
+        "association_or_organization",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "2121 Children's Museum Dr, Denver, CO 80211, USA",
+      "location": {
+        "latitude": 39.7486272,
+        "longitude": -105.01697779999999
+      },
+      "rating": 4.5,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 1861,
+      "displayName": {
+        "text": "Children's Museum of Denver at Marsico Campus",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "An old fire truck, bubble-blowing lab & other interactive exhibits help kids learn by participating.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJXwSNg9R-bIcRltbMQ0joT70",
+      "types": [
+        "art_museum",
+        "tourist_attraction",
+        "museum",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1201 Bannock St, Denver, CO 80204, USA",
+      "location": {
+        "latitude": 39.7355683,
+        "longitude": -104.9905479
+      },
+      "rating": 4.8,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 694,
+      "displayName": {
+        "text": "The Kirkland at the Denver Art Museum",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "3,500+ art nouveau, art deco, Pop Art & postmodern works & Western landscapes by Vance Kirkland.",
+        "languageCode": "en"
+      }
+    }
+  ]
+}

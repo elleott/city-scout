@@ -1,0 +1,10 @@
+# Never let local secrets or junk into the image (spec §6.2)
+.env
+.venv
+env/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+tests/

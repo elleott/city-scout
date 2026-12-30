@@ -1,0 +1,163 @@
+{
+  "places": [
+    {
+      "id": "ChIJW-JPBdF4bIcRsVLMVFuXFRo",
+      "types": [
+        "restaurant",
+        "american_restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1455 California St, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.7440679,
+        "longitude": -104.9938237
+      },
+      "rating": 4.7,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 6432,
+      "displayName": {
+        "text": "Corinne Denver",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Upscale American eatery and bar with a warm, relaxed vibe at the stylish Le Méridien hotel.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJhw7HbNB4bIcR1RYprjjGutM",
+      "types": [
+        "breakfast_restaurant",
+        "diner",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1500 Curtis Street, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.7462085,
+        "longitude": -104.9956144
+      },
+      "rating": 4.6,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 10867,
+      "displayName": {
+        "text": "Sam's No. 3",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Circa-1927 kitschy diner dishing up big helpings of comfort food from breakfast through dinner.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJfbXb8xV5bIcR1EZgVEoh2Vk",
+      "types": [
+        "fine_dining_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "3638 Navajo St, Denver, CO 80211, USA",
+      "location": {
+        "latitude": 39.767591599999996,
+        "longitude": -105.003762
+      },
+      "rating": 4.7,
+      "regularOpeningHours": {
+        "openNow": false
+      },
+      "priceLevel": "PRICE_LEVEL_VERY_EXPENSIVE",
+      "userRatingCount": 722,
+      "displayName": {
+        "text": "Wildflower",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Area-sourced Italian & Mexican dishes are paired with a robust drink menu at this old-timey eatery.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJSTCdFcV4bIcR9fGSPBKtdTM",
+      "types": [
+        "american_restaurant",
+        "fine_dining_restaurant",
+        "steak_house",
+        "lounge_bar",
+        "seafood_restaurant",
+        "night_club",
+        "sushi_restaurant",
+        "japanese_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1465 Larimer St, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.7482797,
+        "longitude": -104.998984
+      },
+      "rating": 4.6,
+      "regularOpeningHours": {
+        "openNow": false
+      },
+      "priceLevel": "PRICE_LEVEL_VERY_EXPENSIVE",
+      "userRatingCount": 2743,
+      "displayName": {
+        "text": "Ocean Prime",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Upscale chain known for its sophisticated decor, long wine list & classic steak & seafood menu.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJC4cKadd4bIcRgbLBZ79ZiP8",
+      "types": [
+        "steak_house",
+        "seafood_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1801 California St, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.7475338,
+        "longitude": -104.9895298
+      },
+      "rating": 4.7,
+      "regularOpeningHours": {
+        "openNow": false
+      },
+      "priceLevel": "PRICE_LEVEL_VERY_EXPENSIVE",
+      "userRatingCount": 4655,
+      "displayName": {
+        "text": "Guard and Grace",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Modern steakhouse serving chops, small plates & fine wines in an airy space with a raw bar & patio.",
+        "languageCode": "en"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "place_id": "ChIJW-JPBdF4bIcRsVLMVFuXFRo",
+  "name": "Corinne Denver",
+  "pros": [
+    "Attentive, friendly, and professional servers",
+    "Consistently praised food including Wagyu burger, spicy shrimp, braised beef, and desserts",
+    "Popular starters such as housemade biscuits, crab croquettes/balls, and kale/apple salad",
+    "Option for half orders of soup or salad",
+    "Prompt service during breakfast"
+  ],
+  "cons": [
+    "Kitchen and food service disorganization causing long waits for appetizers and entrees",
+    "Occasional mix-ups with drink orders and wrong entrees brought to tables"
+  ],
+  "sentiment": 0.88,
+  "sample_quotes": [
+    "Marco was an outstanding waiter — friendly, attentive, professional, and genuinely made our evening special.",
+    "The Housemade Biscuits are a must-get, paired with the Crab Croquettes, two very good starters.",
+    "The biggest issue was simply the inconsistency and lack of organization with the kitchen and food service."
+  ],
+  "review_count": 5
+}

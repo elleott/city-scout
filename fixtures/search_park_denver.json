@@ -1,0 +1,139 @@
+{
+  "places": [
+    {
+      "id": "ChIJJyDOGlJ5bIcRQ-oSnAOOwf8",
+      "types": [
+        "city_park",
+        "park",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "2001 Colorado Blvd, Denver, CO 80205, USA",
+      "location": {
+        "latitude": 39.7476212,
+        "longitude": -104.9498084
+      },
+      "rating": 4.6,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 12464,
+      "displayName": {
+        "text": "Denver City Park",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "This expansive greenspace has amenities such as a zoo, museum & golf course, plus areas for hiking.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJH_pMDcB4bIcRzYaLaau8pkI",
+      "types": [
+        "park",
+        "tourist_attraction",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "2250 15th St, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.754653999999995,
+        "longitude": -105.0073456
+      },
+      "rating": 4.7,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 3220,
+      "displayName": {
+        "text": "Confluence Park",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Placid riverside park featuring benches, grassy lawns, biking & walking trails, plus a kayak run.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJsVtN4lh-bIcRW0UTYKASFek",
+      "types": [
+        "park",
+        "tourist_attraction",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "701 S Franklin St, Denver, CO 80209, USA",
+      "location": {
+        "latitude": 39.6999628,
+        "longitude": -104.97180469999999
+      },
+      "rating": 4.8,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 6929,
+      "displayName": {
+        "text": "Washington Park",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Expansive, grassy grounds with paths for running, ponds for boating, or fishing & tennis courts.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJJdKXyUKHa4cRPs7rfBrtZsI",
+      "types": [
+        "park",
+        "tourist_attraction",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1700 N Sheridan Blvd, Denver, CO 80212, USA",
+      "location": {
+        "latitude": 39.744568799999996,
+        "longitude": -105.0454817
+      },
+      "rating": 4.6,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 6532,
+      "displayName": {
+        "text": "Sloan's Lake Park",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Denver's 2nd largest park, with jogging paths & grassy spots around a boating-friendly lake.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJE7gnuKt4bIcRhVM3fE9Rn28",
+      "types": [
+        "park",
+        "tourist_attraction",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1290 Knox Ct, Denver, CO 80219, USA",
+      "location": {
+        "latitude": 39.7364861,
+        "longitude": -105.03110389999999
+      },
+      "rating": 4.5,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "userRatingCount": 3126,
+      "displayName": {
+        "text": "Paco Sánchez Park",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Riverside neighborhood park with a towering play structure, baseball fields & open green space.",
+        "languageCode": "en"
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "places": [
+    {
+      "id": "ChIJW-JPBdF4bIcRPRTSYvAOiEo",
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1475 California St, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.7442539,
+        "longitude": -104.993871
+      },
+      "rating": 4.7,
+      "regularOpeningHours": {
+        "openNow": false
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 3946,
+      "displayName": {
+        "text": "54thirty Rooftop",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "On the 20th-floor roof of Le Méridien hotel, this open-air lounge offers panoramas & fire pits.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJz2Byakd5bIcRvOcJ16q_JJA",
+      "types": [
+        "cocktail_bar",
+        "coffee_shop",
+        "cafe",
+        "wine_bar",
+        "food_store",
+        "bar",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1660 Wynkoop St Ste 100, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.7521134,
+        "longitude": -105.00008729999999
+      },
+      "rating": 4.7,
+      "regularOpeningHours": {
+        "openNow": true
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 415,
+      "displayName": {
+        "text": "The Wild",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Craft cocktails, coffee & shared plates presented in a trendy location that has a bar & a patio.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJG4dcFX55bIcRQvFup-odtxc",
+      "types": [
+        "cocktail_bar",
+        "lounge_bar",
+        "coffee_shop",
+        "cafe",
+        "night_club",
+        "food_store",
+        "bar",
+        "restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1280 25th St, Denver, CO 80205, USA",
+      "location": {
+        "latitude": 39.7572854,
+        "longitude": -104.98650389999999
+      },
+      "rating": 4.6,
+      "regularOpeningHours": {
+        "openNow": false
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 1827,
+      "displayName": {
+        "text": "Death & Co Denver",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Coloradan offshoot of the New York cocktail bar offering a sophisticated space for specialty drinks.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJedEujDV5bIcRB1SGOdPEoqY",
+      "types": [
+        "sports_bar",
+        "american_restaurant",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1601 19th St Unit 100, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.7544854,
+        "longitude": -104.9967483
+      },
+      "rating": 4.9,
+      "regularOpeningHours": {
+        "openNow": false
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 9925,
+      "displayName": {
+        "text": "Tom's Watch Bar",
+        "languageCode": "en"
+      },
+      "editorialSummary": {
+        "text": "Sports matches on multiple TV screens, classic bar food & freshly brewed beer in a lively venue.",
+        "languageCode": "en"
+      }
+    },
+    {
+      "id": "ChIJ6QdWCZh5bIcRzjkjBPT0rEI",
+      "types": [
+        "lounge_bar",
+        "night_club",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "formattedAddress": "1600 17th St CO, Denver, CO 80202, USA",
+      "location": {
+        "latitude": 39.7522538,
+        "longitude": -104.9993332
+      },
+      "rating": 4.6,
+      "regularOpeningHours": {
+        "openNow": false
+      },
+      "priceLevel": "PRICE_LEVEL_MODERATE",
+      "userRatingCount": 350,
+      "displayName": {
+        "text": "Cruise Room",
+        "languageCode": "en"
+      }
+    }
+  ]
+}
